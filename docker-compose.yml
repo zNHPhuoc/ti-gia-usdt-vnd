@@ -1,0 +1,12 @@
+services:
+  bot-service:
+    container_name: bot-service
+    build:
+      context: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

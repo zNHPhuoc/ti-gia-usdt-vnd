@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(printf 'requests==2.31.0\\\\npython-telegram-bot==20.7\\\\npytz==2024.1\\\\npython-dotenv==1.0.0\\\\n')"
+    ]
+  }
+}
